@@ -9,3 +9,9 @@ Untracked files:
         notas.txt
 
 nothing added to commit but untracked files present (use "git add" to track) -->
+
+
+Datos del creador:
+Nombre: Arthur
+Fecha: 14/12/26
+Descripcion: Este es el proyecto de evaluacion donde practicaremos git y probablemente algunas cosas mas
